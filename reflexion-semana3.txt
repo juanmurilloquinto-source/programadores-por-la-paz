@@ -1,0 +1,1 @@
+Git mantiene un registro de cambios para no perder trabajo. 
